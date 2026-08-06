@@ -7,7 +7,7 @@ from todo_manager import TodoManager
 console = Console()
 
 
-def main():
+def todo():
   parser = build_parser()
   args = parser.parse_args()
 
@@ -47,4 +47,4 @@ def main():
 
 
 if __name__ == "__main__":
-  main()
+  todo()
